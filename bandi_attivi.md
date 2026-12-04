@@ -1,4 +1,4 @@
-# Bandi e Opportunità Attive - 2026-12-03
+# Bandi e Opportunità Attive - 2026-12-04
 
 | N° | Titolo Bando | Stato Candidature | Categoria | Scadenza | Scheda UniBo | PDF Bando |
 | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
