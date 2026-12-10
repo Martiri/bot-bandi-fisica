@@ -1,3 +1,3 @@
-# Bandi in Scadenza nei Prossimi 30 Giorni - 2026-12-09
+# Bandi in Scadenza nei Prossimi 30 Giorni - 2026-12-10
 
 *Nessun bando presente.*
