@@ -75,7 +75,7 @@
     "riassunto": "Tu sei qui: Home / Borse di studio, esoneri, bandi di mobilità e assegni di tutorato alla pari Esonero totale per merito per chi si iscrive al primo anno dei corsi di Laurea Magistrale scadenza: Valido tutto l'anno Mi interessa se: Studio al primo anno, Studio dal secondo anno in poi, Ho una laurea Se ti iscrivi al primo anno dei corsi di Laurea Magistrale e hai specifici requisiti di merito. Tipo di corso: Laurea, Laurea magistrale a ciclo unico…",
     "nota_fonte": "Descrizione tratta dalla scheda informativa web",
     "first_seen": "2026-09-17",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "is_nuovo": false,
     "data_scadenza_parsed": null,
     "giorni_mancanti": null,
@@ -205,9 +205,10 @@
     "is_nuovo": false,
     "data_scadenza_parsed": null,
     "giorni_mancanti": null,
-    "stato_domanda": "APERTO",
+    "stato_domanda": "SCADUTO",
     "data_apertura_domande": "2026-12-03",
-    "motivo_apertura": "Nuovo bando appena pubblicato con candidature aperte"
+    "motivo_apertura": "Nuovo bando appena pubblicato con candidature aperte",
+    "data_chiusura": "2026-12-15"
   },
   "https://bandi.unibo.it/s/aform9/aform-settore-servizi-didattici-scienze-cittadella-bando-di-selezione-per-contratti-di-tutorato-per-attivita-di-laboratorio-2-ciclo-del-dipartimento-di-fisica-e-astronomia-a-a-2026-2027": {
     "titolo": "AFORM Settore Servizi Didattici \"Scienze Cittadella\" - Bando di selezione per contratti di tutorato per attività di laboratorio (2° ciclo) del Dipartimento di Fisica e Astronomia - a.a. 2026/2027",
@@ -222,7 +223,7 @@
     "riassunto": "comma 10, della legge n. 230/2005 “Criteri e modalità per il conferimento da parte degli Atenei di incarichi di insegnamento gratuiti e retribuiti”, con particolare riferimento all’articolo 2, secondo cui “I bandi debbono indicare i criteri e le modalità in base alle quali deve essere effettuata la valutazione comparativa delle pubblicazioni scientifiche e del curriculum complessivo dei candidati, e delle eventuali prove previste, con riferimento…",
     "nota_fonte": "Riassunto estratto dal PDF del bando",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "is_nuovo": false,
     "data_scadenza_parsed": null,
     "giorni_mancanti": null,
