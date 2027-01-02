@@ -1,4 +1,4 @@
-# Bandi e Opportunità Attive - 2027-01-01
+# Bandi e Opportunità Attive - 2027-01-02
 
 | N° | Titolo Bando | Stato Candidature | Categoria | Scadenza | Scheda UniBo | PDF Bando |
 | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
